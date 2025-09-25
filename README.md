@@ -1,7 +1,7 @@
 # fivem-player-list
 
 Simple website that displays all players connected to a selected server.
-Available here: [https://igorovh.github.io/fivem-player-list/](https://igorovh.github.io/fivem-player-list/)
+Available here: [https://Zetrox6969.github.io/fivem-player-list/](https://Zetrox6969.github.io/fivem-player-list/)
 
 It uses the FiveM endpoint, which is also used in their UI:
 
@@ -19,4 +19,4 @@ Find the server in the FiveM client and click on it.
 On the right side you will see a "join URL", where the last fragment is the **Server ID**. Example:
 `cfx.re/join/vp4rxq` -> **vp4rxq**  
   
-![image](https://github.com/igorovh/fivem-player-list/assets/37638480/cc4427f2-9fb0-4a9a-822b-db3344845b21)
+![image](https://github.com/Zetrox6969/fivem-player-list/assets/37638480/cc4427f2-9fb0-4a9a-822b-db3344845b21)
